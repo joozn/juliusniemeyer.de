@@ -1,5 +1,5 @@
 # juliusniemeyer.de – Website von Julius als Künstler, mit vorbereitetem Werk-Shop
-> Art: Website · Ordner `C:\dev\01_websites\juliusniemeyer-web` · Repo `github.com/joozn/juliusniemeyer.de` (Push auf main = Deploy) · App-ID `website` · https://juliusniemeyer.de · Stand: 2026-11-02
+> Art: Website · Ordner `C:\dev\01_websites\juliusniemeyer-web` · Repo `github.com/joozn/juliusniemeyer.de` (Push auf main = Deploy) · App-ID `website` · https://juliusniemeyer.de · Stand: 2026-11-05
 
 ## Was ist das
 Die persönliche Künstler-Website von Julius: Werkgruppen (Installation, Flat Works, Other), Artist Statement, CV.
@@ -9,7 +9,7 @@ fertig vorbereitet; Werke, Preise und Verkäufe führt SPINE, Zahlung läuft üb
 die Website zeigt nur an.
 
 ## Stand
-- **Live auf https://juliusniemeyer.de** seit 12.10.2026 (Hetzner). Deployt ist `0e1fbf7` (origin/main, 15.10.2026);
+- **Live auf https://juliusniemeyer.de** seit 12.10.2026 (Hetzner). Deployt ist `5e502b1` (main, 04.11.2026, inkl. EN/DE und CMS-Login);
   die Shop-Vorarbeiten aus dem Zweig `shop-vorbereitung` sind damit auf main, der Shop selbst ist aber **aus**
   (GitHub-Variablen `SHOP_LIVE`/`SPINE_URL` nicht gesetzt, „Available“ zeigt „Coming soon“).
 - Cargo ist gekündigt (12.10.). Testbetrieb-Block `website.studioniemeyer.de` am 15.10. aus Caddy entfernt.
@@ -18,13 +18,13 @@ die Website zeigt nur an.
 - Shop-Code fertig: Live-Schalter `SHOP_LIVE`, Widerrufsfunktion (§ 356a BGB), `npm test` 7 Fälle grün (a15a478).
   SPINE-Kanal `juliusniemeyer` ist auf dem Server veröffentlicht (14.10.).
 - `favicon.ico` und `og-image.jpg` sind wieder da (15.10.).
-- CMS-Login über den Mainframe (1.11.2026): Mainframe live (103ee9f, Route `/cms-auth/auth`, Knopf „Inhalte pflegen“ in der Kachel „Website“); Token (fine-grained, nur dieses Repo, läuft Okt. 2027 ab) liegt als `STUDIO_CMS_TOKEN_WEBSITE` auf dem Server und geht nur an juliusniemeyer.de. `admin/config.yml` hat `base_url: https://studio.studioniemeyer.de/cms-auth` – **noch nicht auf main**: liegt auf Zweig `claude/cms-login` (3bbc37f, gepusht, kein Deploy). /admin ist noch ungetestet.
+- **CMS-Login über den Mainframe live und getestet (04./05.11.2026):** `/admin` → „Mit GitHub anmelden“ → Mainframe-Popup → drin. Mainframe-Seite: `server/cmsauth.mjs`, Route `/cms-auth/auth`; Token (fine-grained, nur dieses Repo, läuft Okt. 2027 ab) liegt als `STUDIO_CMS_TOKEN_WEBSITE` in `/opt/studio/.env`, geht nur an juliusniemeyer.de. `admin/config.yml`: `base_url: https://studio.studioniemeyer.de/cms-auth`.
 
 ## Wie es weitergeht
 1. Shop live schalten im gemeinsamen Deploy-Termin nach SPINE, Ablauf in `deploy/RUNBOOK-SHOP-LIVE.md`
    (Variablen `SHOP_LIVE=1`, `SPINE_URL=https://oeuvre.studioniemeyer.de`). Der Build bricht ab, solange Rechtstexte Entwurf sind.
 2. Testkauf (Karte 4242 + PayPal, danach erstatten), danach zurück auf „Coming soon“, bis Julius den echten Start freigibt.
-3. Zweig `claude/cms-login` mit Julius' OK nach `main` (= Deploy der Seite), dann /admin im Browser testen (Mainframe-Login → „Inhalte pflegen“); danach Zweig löschen, im Mainframe `claude/cms-login` samt Worktree aufräumen, Mainframe-CLAUDE.md „Stand“ + Tag `live-2026-11-01c`; Token vor Ablauf (Okt. 2027) erneuern: `set-cms-token.sh` im Mainframe.
+3. Token vor Ablauf (Okt. 2027) erneuern: neuen fine-grained Token bei GitHub, dann `set-cms-token.sh` im Mainframe (Terminal, nicht in der Sitzung).
 
 Wartet auf Julius:
 - Rechtstexte AGB, Widerruf, Versand über eRecht24 prüfen, Datenschutz um Stripe und PayPal ergänzen (E12).
