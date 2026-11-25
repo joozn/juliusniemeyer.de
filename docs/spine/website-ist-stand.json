@@ -1,0 +1,816 @@
+{
+	"format": "website/1",
+	"channel": "juliusniemeyer",
+	"locales": [
+		"en",
+		"de"
+	],
+	"defaultLocale": "en",
+	"site": {
+		"email": "niemeyer.julius@googlemail.com",
+		"description": {
+			"en": "Julius Niemeyer is an artist working with installations and flat works that investigate systems, networks, and processes through research-based, interdisciplinary methodologies.",
+			"de": "Julius Niemeyer ist Künstler und arbeitet mit Installationen und Flat Works, die Systeme, Netzwerke und Prozesse durch forschungsbasierte, interdisziplinäre Methoden untersuchen."
+		},
+		"footerQuote": {
+			"en": "all ordered systems tend toward disorder",
+			"de": "alle geordneten Systeme neigen zur Unordnung"
+		},
+		"footerCredit": "fig. - studioniemeyer",
+		"announcement": null
+	},
+	"groups": [
+		{
+			"key": "installation",
+			"title": {
+				"en": "Installation",
+				"de": "Installation"
+			},
+			"intro": {
+				"en": "*Installations* for Julius Niemeyer articulate a research-driven artistic practice grounded in the analysis of systems, networks, and processual structures. His work employs scientific terminology to describe phenomena such as entropy, decay, vectorial relations, and dynamic equilibria as operative principles within contemporary socio-technical environments. Rather than treating these concepts metaphorically, his installations translate them into spatial, material, and temporal configurations.\n\nThrough complex, site-specific installations integrating digital fabrication, interactive technologies, and sculptural methodologies, Niemeyer constructs experimentally structured environments. These function as analytical fields in which relational patterns, systemic dependencies, and transformational processes are examined. His practice positions art as an epistemic tool—methodologically exploratory and iterative—capable of generating knowledge beyond conventional disciplinary boundaries.",
+				"de": "*Installationen* von Julius Niemeyer artikulieren eine forschungsgeleitete künstlerische Praxis, die auf der Analyse von Systemen, Netzwerken und prozessualen Strukturen beruht. Seine Arbeit verwendet wissenschaftliche Begriffe, um Phänomene wie Entropie, Zerfall, vektorielle Beziehungen und dynamische Gleichgewichte als wirksame Prinzipien in zeitgenössischen sozio-technischen Umgebungen zu beschreiben. Statt diese Konzepte metaphorisch zu behandeln, übersetzen seine Installationen sie in räumliche, materielle und zeitliche Konfigurationen.\n\nDurch komplexe, ortsspezifische Installationen, die digitale Fabrikation, interaktive Technologien und bildhauerische Methoden verbinden, konstruiert Niemeyer experimentell strukturierte Umgebungen. Sie fungieren als analytische Felder, in denen Beziehungsmuster, systemische Abhängigkeiten und Transformationsprozesse untersucht werden. Seine Praxis versteht Kunst als epistemisches Werkzeug – methodisch explorativ und iterativ –, das Wissen jenseits herkömmlicher Disziplingrenzen hervorbringen kann."
+			},
+			"items": [
+				{
+					"fig": "SKI-26.01",
+					"image": {
+						"file": "installation-01-ds105411.webp"
+					},
+					"caption": {
+						"en": "“skia” (2026) / Sound Biesenthal 2026 / Foto: Julius Niemeyer\n\nTwo *Phantoms* from *Skia*, suspended and installed at Art Biesenthal — faceted acrylic bodies that hang, wait, and move.",
+						"de": "“skia” (2026) / Sound Biesenthal 2026 / Foto: Julius Niemeyer\n\nZwei *Phantome* aus *Skia*, aufgehängt und installiert bei Art Biesenthal – facettierte Acrylkörper, die hängen, warten und sich bewegen."
+					}
+				},
+				{
+					"fig": "SKI-26.02",
+					"image": {
+						"file": "installation-02-ds105436.webp"
+					},
+					"caption": {
+						"en": "“skia” (2026) / Sound Biesenthal 2026 / Foto: Julius Niemeyer\n\nEach unit tracks the presence of visitors by radar and answers with vertical motion: drawing back when approached, rising to explore when watched.",
+						"de": "“skia” (2026) / Sound Biesenthal 2026 / Foto: Julius Niemeyer\n\nJede Einheit erfasst die Anwesenheit der Besucher*innen per Radar und antwortet mit vertikaler Bewegung: Sie weicht zurück, wenn man sich nähert, und steigt auf, um zu erkunden, wenn sie beobachtet wird."
+					}
+				},
+				{
+					"fig": "SKI-26.03",
+					"image": {
+						"file": "installation-03-ds105430.webp"
+					},
+					"caption": {
+						"en": "“skia” (2026) / Sound Biesenthal 2026 / Foto: Julius Niemeyer\n\nSeen here in the space, the shadows they cast are never fixed — they shift with whoever stands beneath them.",
+						"de": "“skia” (2026) / Sound Biesenthal 2026 / Foto: Julius Niemeyer\n\nHier im Raum zu sehen: Die Schatten, die sie werfen, sind nie fest – sie verschieben sich mit jedem, der darunter steht."
+					}
+				},
+				{
+					"fig": "SKI-26.04",
+					"image": {
+						"file": "installation-04-ds105472.webp"
+					},
+					"caption": {
+						"en": "“skia” (2026) / Sound Biesenthal 2026 / Foto: Julius Niemeyer\n\n*Skia* draws on Plato&#x27;s allegory of the cave and the observer effect in quantum physics: the idea that nothing can be watched without being changed by the watching.\n\nThe phantoms make this tangible — they never simply exist for the viewer, but exist *because* of them, shifting and reacting so that presence itself becomes the material the work is made of.",
+						"de": "“skia” (2026) / Sound Biesenthal 2026 / Foto: Julius Niemeyer\n\n*Skia* greift Platons Höhlengleichnis und den Beobachtereffekt der Quantenphysik auf: die Vorstellung, dass sich nichts beobachten lässt, ohne durch das Beobachten verändert zu werden.\n\nDie Phantome machen das greifbar – sie existieren nie einfach für das Gegenüber, sondern *wegen* dessen, verschieben sich und reagieren, sodass Anwesenheit selbst zum Material der Arbeit wird."
+					}
+				},
+				{
+					"fig": "CSD-25.01",
+					"image": {
+						"file": "installation-05-testing-facility-nebyula-rosastern-01-12.webp"
+					},
+					"caption": {
+						"en": "“chronos - state of decay” (2025) / main body / Foto: Dirk Tacke",
+						"de": "“chronos - state of decay” (2025) / Hauptkörper / Foto: Dirk Tacke"
+					}
+				},
+				{
+					"fig": "CSD-25.02",
+					"image": {
+						"file": "installation-06-testing-facility-nebyula-rosastern-01-12.webp"
+					},
+					"caption": {
+						"en": "“chronos - state of decay” (2025) / geiger counters\n\n/ Foto: Dirk Tacke",
+						"de": "“chronos - state of decay” (2025) / Geigerzähler\n\n/ Foto: Dirk Tacke"
+					}
+				},
+				{
+					"fig": "CSD-25.03",
+					"image": {
+						"file": "installation-07-testing-facility-nebyula-rosastern-01-12.webp"
+					},
+					"caption": {
+						"en": "“chronos - state of decay” (2025) / installation view\n\n/ Foto: Dirk Tacke",
+						"de": "“chronos - state of decay” (2025) / Installationsansicht\n\n/ Foto: Dirk Tacke"
+					}
+				},
+				{
+					"fig": "CSD-25.04",
+					"image": {
+						"file": "installation-08-ds1z-quickprint1.webp"
+					},
+					"caption": {
+						"en": "“chronos - state of decay” (2025) / decayimpulse / Foto: JN",
+						"de": "“chronos - state of decay” (2025) / decayimpulse / Foto: JN"
+					}
+				},
+				{
+					"fig": "CSD-25.05",
+					"image": {
+						"file": "installation-09-testing-facility-nebyula-rosastern-01-12.webp"
+					},
+					"caption": {
+						"en": "“chronos - state of decay” (2025) / main body _ decay state / Foto: Dirk Tacke",
+						"de": "“chronos - state of decay” (2025) / Hauptkörper _ Zerfallszustand / Foto: Dirk Tacke"
+					}
+				},
+				{
+					"fig": "THY-25.01",
+					"image": {
+						"file": "installation-10-theresamariaforthaus-56684.webp"
+					},
+					"caption": {
+						"en": "“thymia” (2025) - Installation @Science Week Berlin 2025 next to a work by Andreas Greiner",
+						"de": "“thymia” (2025) - Installation @Science Week Berlin 2025 neben einer Arbeit von Andreas Greiner"
+					}
+				},
+				{
+					"fig": "THY-25.02",
+					"image": {
+						"file": "installation-11-theresamariaforthaus-56720.webp"
+					},
+					"caption": {
+						"en": "“thymia” (2025) - Claudio Flores Founder of Mimotype introducing Scarlet-M into thymia",
+						"de": "“thymia” (2025) - Claudio Flores, Gründer von Mimotype, bringt Scarlet-M in thymia ein"
+					}
+				},
+				{
+					"fig": "THY-25.03",
+					"image": {
+						"file": "installation-12-theresamariaforthaus-56892.webp"
+					},
+					"caption": {
+						"en": "“thymia” (2025) - View into the installation",
+						"de": "“thymia” (2025) - Blick in die Installation"
+					}
+				},
+				{
+					"fig": "THY-25.04",
+					"image": {
+						"file": "installation-13-theresamariaforthaus-56702.webp"
+					},
+					"caption": {
+						"en": "“thymia” (2025) - resin print of thymia",
+						"de": "“thymia” (2025) - Harzdruck von thymia"
+					}
+				},
+				{
+					"fig": "THY-25.05",
+					"image": {
+						"file": "installation-14-mimotype04.webp"
+					},
+					"caption": {
+						"en": "“thymia” (2025) - Protein by Mimotype in the lab",
+						"de": "“thymia” (2025) - Protein von Mimotype im Labor"
+					}
+				},
+				{
+					"fig": "THY-25.06",
+					"image": {
+						"file": "installation-15-screenshot-2025-11-04-062721.webp"
+					},
+					"caption": {
+						"en": "“thymia” (2025) - Volumetric cloud simulation converted from voxels to 3d volume",
+						"de": "“thymia” (2025) - Volumetrische Wolkensimulation, von Voxeln in ein 3D-Volumen umgerechnet"
+					}
+				},
+				{
+					"fig": "THY-25.07",
+					"image": {
+						"file": "installation-16-theresamariaforthaus-56709.webp"
+					},
+					"caption": {
+						"en": "“thymia” (2025) - View into the UV-chamber",
+						"de": "“thymia” (2025) - Blick in die UV-Kammer"
+					}
+				},
+				{
+					"fig": "THY-25.08",
+					"image": {
+						"file": "installation-17-screenshot-2025-11-04-062818.webp"
+					},
+					"caption": {
+						"en": "“thymia” (2025) - Volumetric cloud simulation converted from voxels to 3d volume",
+						"de": "“thymia” (2025) - Volumetrische Wolkensimulation, von Voxeln in ein 3D-Volumen umgerechnet"
+					}
+				},
+				{
+					"fig": "THY-25.09",
+					"image": {
+						"file": "installation-18-theresamariaforthaus-56659.webp"
+					},
+					"caption": {
+						"en": "“thymia” (2025) - Installation View",
+						"de": "“thymia” (2025) - Installationsansicht"
+					}
+				},
+				{
+					"fig": "CGD-25.01",
+					"image": {
+						"file": "installation-19-poster-diplom-final-zeichenflche-1-small.webp"
+					},
+					"caption": {
+						"en": "“chronos - constant growth constant decay” (2025) - Poster",
+						"de": "“chronos - constant growth constant decay” (2025) - Poster"
+					}
+				},
+				{
+					"fig": "CGD-25.02",
+					"image": {
+						"file": "installation-20-diplom-2025-julius-niemeyer-chronos-2025.webp"
+					},
+					"caption": {
+						"en": "“chronos - constant growth constant decay” (2025) - installation view",
+						"de": "“chronos - constant growth constant decay” (2025) - Installationsansicht"
+					}
+				},
+				{
+					"fig": "CGD-25.03",
+					"image": {
+						"file": "installation-21-diplom-2025-julius-niemeyer-chronos-2025.webp"
+					},
+					"caption": {
+						"en": "“chronos - constant growth constant decay” (2025) - installation view, accompanying poster series",
+						"de": "“chronos - constant growth constant decay” (2025) - Installationsansicht, begleitende Posterserie"
+					}
+				},
+				{
+					"fig": "CGD-25.04",
+					"image": {
+						"file": "installation-22-ds14730.webp"
+					},
+					"caption": {
+						"en": "“chronos - constant growth constant decay” (2025) - self build geophones and speaker combination sending sound impulse through scagliola and metal plates",
+						"de": "“chronos - constant growth constant decay” (2025) - selbstgebaute Kombination aus Geophonen und Lautsprecher, die Klangimpulse durch Scagliola und Metallplatten senden"
+					}
+				},
+				{
+					"fig": "CGD-25.05",
+					"image": {
+						"file": "installation-23-diplom-2025-julius-niemeyer-chronos-2025.webp"
+					},
+					"caption": {
+						"en": "“chronos - constant growth constant decay” (2025) - engineered and 3dprinted horn sculpture interfacing wall",
+						"de": "“chronos - constant growth constant decay” (2025) - konstruierte, 3D-gedruckte Horn-Skulptur als Schnittstelle zur Wand"
+					}
+				},
+				{
+					"fig": "CGD-25.06",
+					"image": {
+						"file": "installation-24-diplom-2025-julius-niemeyer-chronos-2025.webp"
+					},
+					"caption": {
+						"en": "“chronos - constant growth constant decay” (2025) - installed geiger counters sending impulses into the system",
+						"de": "“chronos - constant growth constant decay” (2025) - installierte Geigerzähler, die Impulse in das System senden"
+					}
+				},
+				{
+					"fig": "CGD-25.07",
+					"image": {
+						"file": "installation-25-diplom-2025-julius-niemeyer-chronos-2025.webp"
+					},
+					"caption": {
+						"en": "“chronos - constant growth constant decay” (2025) - antennas collecting datastreams and injecting into the central server",
+						"de": "“chronos - constant growth constant decay” (2025) - Antennen, die Datenströme sammeln und in den zentralen Server einspeisen"
+					}
+				},
+				{
+					"fig": "CGD-25.08",
+					"image": {
+						"file": "installation-26-diplom-2025-julius-niemeyer-chronos-2025.webp"
+					},
+					"caption": {
+						"en": "“chronos - constant growth constant decay” (2025) - signage",
+						"de": "“chronos - constant growth constant decay” (2025) - Beschilderung"
+					}
+				},
+				{
+					"fig": "CGD-25.09",
+					"image": {
+						"file": "installation-27-ds14724.webp"
+					},
+					"caption": {
+						"en": "“chronos - constant growth constant decay” (2025) - self build geophones and speaker combination sending sound impulse through scagliola and metal plates",
+						"de": "“chronos - constant growth constant decay” (2025) - selbstgebaute Kombination aus Geophonen und Lautsprecher, die Klangimpulse durch Scagliola und Metallplatten senden"
+					}
+				},
+				{
+					"fig": "CGD-25.10",
+					"image": {
+						"file": "installation-28-diplom-2025-julius-niemeyer-chronos-2025.webp"
+					},
+					"caption": {
+						"en": "“chronos - constant growth constant decay” (2025) - central computation server",
+						"de": "“chronos - constant growth constant decay” (2025) - zentraler Rechenserver"
+					}
+				},
+				{
+					"fig": "SOS-21.01",
+					"image": {
+						"file": "installation-29-20210722-114811738-ios.webp"
+					},
+					"caption": {
+						"en": "“sonic sync” (2021) - Group Performance @ Lenbachhaus Munich",
+						"de": "“sonic sync” (2021) - Gruppenperformance @ Lenbachhaus München"
+					}
+				},
+				{
+					"fig": "SOS-21.02",
+					"image": {
+						"file": "installation-30-20210722-114755142-ios.webp"
+					},
+					"caption": {
+						"en": "“sonic sync” (2021) - Group Performance @ Lenbachhaus Munich",
+						"de": "“sonic sync” (2021) - Gruppenperformance @ Lenbachhaus München"
+					}
+				}
+			]
+		},
+		{
+			"key": "flat-works",
+			"title": {
+				"en": "Flat Works",
+				"de": "Flat Works"
+			},
+			"intro": {
+				"en": "The *Flat Works* extend Julius Niemeyer’s investigation of systems and processes into two-dimensional formats. Operating as analytical surfaces, these works translate complex structures—such as vector fields, gradients, decay functions, and network logics—into graphical, diagrammatic, and material compositions. Rather than serving as representations, the works function as operative models that condense spatial, temporal, and relational information. Through seriality, modulation, and rule-based variation, the *Flat Works* examine how systemic behaviors can be abstracted, stabilized, or disrupted within controlled parameters, positioning the image plane as a site of research, notation, and critical observation.",
+				"de": "Die *Flat Works* führen Julius Niemeyers Untersuchung von Systemen und Prozessen in zweidimensionalen Formaten fort. Als analytische Oberflächen übersetzen diese Arbeiten komplexe Strukturen – etwa Vektorfelder, Gradienten, Zerfallsfunktionen und Netzwerklogiken – in grafische, diagrammatische und materielle Kompositionen. Statt Darstellungen zu sein, fungieren die Arbeiten als operative Modelle, die räumliche, zeitliche und relationale Informationen verdichten. Durch Serialität, Modulation und regelbasierte Variation untersuchen die *Flat Works*, wie sich systemisches Verhalten innerhalb kontrollierter Parameter abstrahieren, stabilisieren oder stören lässt, und begreifen die Bildfläche als Ort von Forschung, Notation und kritischer Beobachtung."
+			},
+			"items": [
+				{
+					"fig": "SOP-25.01",
+					"image": {
+						"file": "flat-works-01-ds105307.webp"
+					},
+					"caption": {
+						"en": "“sources of power” (2025) - airbrush and 3d print Painting\n\n(armoured painting series)",
+						"de": "“sources of power” (2025) - Airbrush und 3D-Druck, Malerei\n\n(Armoured-Painting-Serie)"
+					}
+				},
+				{
+					"fig": "SOP-25.02",
+					"image": {
+						"file": "flat-works-02-ds105309.webp"
+					},
+					"caption": {
+						"en": "“sources of power” (2025) - airbrush and 3d print Painting\n\n(armoured painting series)",
+						"de": "“sources of power” (2025) - Airbrush und 3D-Druck, Malerei\n\n(Armoured-Painting-Serie)"
+					}
+				},
+				{
+					"fig": "QUI-26.01",
+					"image": {
+						"file": "flat-works-03-ds105414bear.webp"
+					},
+					"caption": {
+						"en": "“quantum interferenz” (2026) - airbrush and 3d print Painting\n\n(armoured painting series)",
+						"de": "“quantum interferenz” (2026) - Airbrush und 3D-Druck, Malerei\n\n(Armoured-Painting-Serie)"
+					}
+				},
+				{
+					"fig": "DS1-26.01",
+					"image": {
+						"file": "flat-works-04-ds105486.webp"
+					},
+					"caption": {
+						"en": "“data system no.1” (2026) - airbrush and 3d print Painting\n\n(armoured painting series)",
+						"de": "“data system no.1” (2026) - Airbrush und 3D-Druck, Malerei\n\n(Armoured-Painting-Serie)"
+					}
+				},
+				{
+					"fig": "MMD-25.01",
+					"image": {
+						"file": "flat-works-05-260109-eigen-art-lab-sloppy-highres-2940.webp"
+					},
+					"caption": {
+						"en": "“mind mining - deep extraction” (2025) @ Eigen + Art Lab “sloppy” / airbrush and 3d print / Foto: Peter Oliver Wolff",
+						"de": "“mind mining - deep extraction” (2025) @ Eigen + Art Lab “sloppy” / Airbrush und 3D-Druck / Foto: Peter Oliver Wolff"
+					}
+				},
+				{
+					"fig": "MMD-25.02",
+					"image": {
+						"file": "flat-works-06-260109-eigen-art-lab-sloppy-highres-2943.webp"
+					},
+					"caption": {
+						"en": "“mind mining - deep extraction” (2025) @ Eigen + Art Lab “sloppy” / airbrush and 3d print / Foto: Peter Oliver Wolff",
+						"de": "“mind mining - deep extraction” (2025) @ Eigen + Art Lab “sloppy” / Airbrush und 3D-Druck / Foto: Peter Oliver Wolff"
+					}
+				},
+				{
+					"fig": "SUR-25.01",
+					"image": {
+						"file": "flat-works-07-ds15114.webp"
+					},
+					"caption": {
+						"en": "Installation View “Surprise Surprise” - additional works by Alexander Scharf, Oliver Hausmann und Antonia Schlenk",
+						"de": "Installationsansicht “Surprise Surprise” - weitere Arbeiten von Alexander Scharf, Oliver Hausmann und Antonia Schlenk"
+					}
+				},
+				{
+					"fig": "TOK-23.01",
+					"image": {
+						"file": "flat-works-08-dsc-0035.webp"
+					},
+					"caption": {
+						"en": "“token” (2023) - mdf, laquer",
+						"de": "“token” (2023) - MDF, Lack"
+					}
+				},
+				{
+					"fig": "CHB-25.01",
+					"image": {
+						"file": "flat-works-09-ds15172.webp"
+					},
+					"caption": {
+						"en": "“charlie, bravo” (2025) - airbrush and 3d print Painting\n\n(armoured painting series)",
+						"de": "“charlie, bravo” (2025) - Airbrush und 3D-Druck, Malerei\n\n(Armoured-Painting-Serie)"
+					}
+				},
+				{
+					"fig": "CHB-25.02",
+					"image": {
+						"file": "flat-works-10-ds15170.webp"
+					},
+					"caption": {
+						"en": "“charlie, bravo” and “one up,two down” (2025) - airbrush and 3d print Painting (armoured painting series)",
+						"de": "“charlie, bravo” and “one up,two down” (2025) - Airbrush und 3D-Druck, Malerei (Armoured-Painting-Serie)"
+					}
+				},
+				{
+					"fig": "GDG-25.01",
+					"image": {
+						"file": "flat-works-11-ds105340.webp"
+					},
+					"caption": {
+						"en": "“gold digger” (2025) - airbrush and 3d print Painting\n\n(armoured painting series)",
+						"de": "“gold digger” (2025) - Airbrush und 3D-Druck, Malerei\n\n(Armoured-Painting-Serie)"
+					}
+				},
+				{
+					"fig": "GDG-25.02",
+					"image": {
+						"file": "flat-works-12-ds105348.webp"
+					},
+					"caption": {
+						"en": "“gold digger” (2025) - airbrush and 3d print painting\n\n(armoured painting series)",
+						"de": "“gold digger” (2025) - Airbrush und 3D-Druck, Malerei\n\n(Armoured-Painting-Serie)"
+					}
+				},
+				{
+					"fig": "PRA-25.01",
+					"image": {
+						"file": "flat-works-13-ds105320.webp"
+					},
+					"caption": {
+						"en": "“patch - retail armour” (2025) - airbrush and 3d print Painting\n\n(armoured painting series)",
+						"de": "“patch - retail armour” (2025) - Airbrush und 3D-Druck, Malerei\n\n(Armoured-Painting-Serie)"
+					}
+				},
+				{
+					"fig": "PRA-25.02",
+					"image": {
+						"file": "flat-works-14-ds105325.webp"
+					},
+					"caption": {
+						"en": "“patch - retail armour” (2025) - airbrush and 3d print Painting\n\n(armoured painting series)",
+						"de": "“patch - retail armour” (2025) - Airbrush und 3D-Druck, Malerei\n\n(Armoured-Painting-Serie)"
+					}
+				},
+				{
+					"fig": "PRA-25.03",
+					"image": {
+						"file": "flat-works-15-ds105312.webp"
+					},
+					"caption": {
+						"en": "“patch - retail armour” (2025) - airbrush and 3d print Painting\n\n(armoured painting series)",
+						"de": "“patch - retail armour” (2025) - Airbrush und 3D-Druck, Malerei\n\n(Armoured-Painting-Serie)"
+					}
+				},
+				{
+					"fig": "CGD-25.11",
+					"image": {
+						"file": "flat-works-16-poster-diplom-final-zeichenflche-1-small.webp"
+					},
+					"caption": {
+						"en": "“chronos - constant growth constant decay” (2025) - Poster",
+						"de": "“chronos - constant growth constant decay” (2025) - Poster"
+					}
+				},
+				{
+					"fig": "CGD-25.12",
+					"image": {
+						"file": "flat-works-17-poster-diplom-final-02-small.webp"
+					},
+					"caption": {
+						"en": "“chronos - elephants foot” (2025) - from\n\n“chronos - constant growth constant decay“",
+						"de": "“chronos - elephants foot” (2025) - aus\n\n“chronos - constant growth constant decay“"
+					}
+				},
+				{
+					"fig": "CGD-25.13",
+					"image": {
+						"file": "flat-works-18-poster-diplom-final-03-small.webp"
+					},
+					"caption": {
+						"en": "“chronos - time perception” (2025) - from “chronos - constant growth constant decay“",
+						"de": "“chronos - time perception” (2025) - aus “chronos - constant growth constant decay“"
+					}
+				},
+				{
+					"fig": "CGD-25.14",
+					"image": {
+						"file": "flat-works-19-poster-diplom-final-04-small.webp"
+					},
+					"caption": {
+						"en": "“chronos - master and slave” (2025) - from “chronos - constant growth constant decay“",
+						"de": "“chronos - master and slave” (2025) - aus “chronos - constant growth constant decay“"
+					}
+				},
+				{
+					"fig": "CGD-25.15",
+					"image": {
+						"file": "flat-works-20-poster-diplom-final-07-small.webp"
+					},
+					"caption": {
+						"en": "“chronos - fake/real” (2025) - from “chronos - constant growth constant decay“",
+						"de": "“chronos - fake/real” (2025) - aus “chronos - constant growth constant decay“"
+					}
+				},
+				{
+					"fig": "CGD-25.16",
+					"image": {
+						"file": "flat-works-21-poster-diplom-final-09-small.webp"
+					},
+					"caption": {
+						"en": "“chronos - entropy” (2025) - from “chronos - constant growth constant decay“",
+						"de": "“chronos - entropy” (2025) - aus “chronos - constant growth constant decay“"
+					}
+				},
+				{
+					"fig": "CGD-25.17",
+					"image": {
+						"file": "flat-works-22-poster-diplom-final-10-small.webp"
+					},
+					"caption": {
+						"en": "“chronos - a new dawn” (2025) - from “chronos - constant growth constant decay“",
+						"de": "“chronos - a new dawn” (2025) - aus “chronos - constant growth constant decay“"
+					}
+				},
+				{
+					"fig": "BER-19.01",
+					"image": {
+						"file": "flat-works-23-191122-00191-bear.webp"
+					},
+					"caption": {
+						"en": "“berlin” (2019) - multilayered silkscreen on cardboard (noise series)",
+						"de": "“berlin” (2019) - mehrschichtiger Siebdruck auf Karton (Noise-Serie)"
+					}
+				},
+				{
+					"fig": "BER-19.02",
+					"image": {
+						"file": "flat-works-24-191122-00182-bear.webp"
+					},
+					"caption": {
+						"en": "“berlin” (2019) - multilayered silkscreen on cardboard (noise series)",
+						"de": "“berlin” (2019) - mehrschichtiger Siebdruck auf Karton (Noise-Serie)"
+					}
+				},
+				{
+					"fig": "BER-19.03",
+					"image": {
+						"file": "flat-works-25-191122-00176-bear.webp"
+					},
+					"caption": {
+						"en": "“berlin” (2019) - multilayered silkscreen on cardboard (noise series)",
+						"de": "“berlin” (2019) - mehrschichtiger Siebdruck auf Karton (Noise-Serie)"
+					}
+				},
+				{
+					"fig": "GRV-19.01",
+					"image": {
+						"file": "flat-works-26-191122-00041-bear.webp"
+					},
+					"caption": {
+						"en": "“green velvet” (2019) - multilayered silkscreen on cardboard (noise series)",
+						"de": "“green velvet” (2019) - mehrschichtiger Siebdruck auf Karton (Noise-Serie)"
+					}
+				},
+				{
+					"fig": "GRV-19.02",
+					"image": {
+						"file": "flat-works-27-191122-00047-bear.webp"
+					},
+					"caption": {
+						"en": "“green velvet” (2019) - multilayered silkscreen on cardboard (noise series)",
+						"de": "“green velvet” (2019) - mehrschichtiger Siebdruck auf Karton (Noise-Serie)"
+					}
+				},
+				{
+					"fig": "GRV-19.03",
+					"image": {
+						"file": "flat-works-28-191122-00059-bear.webp"
+					},
+					"caption": {
+						"en": "“green velvet” (2019) - multilayered silkscreen on cardboard (noise series)",
+						"de": "“green velvet” (2019) - mehrschichtiger Siebdruck auf Karton (Noise-Serie)"
+					}
+				},
+				{
+					"fig": "NOI-19.01",
+					"image": {
+						"file": "flat-works-29-191122-00121.webp"
+					},
+					"caption": {
+						"en": "“noise” (2019) - multilayered silkscreen on cardboard (noise series)",
+						"de": "“noise” (2019) - mehrschichtiger Siebdruck auf Karton (Noise-Serie)"
+					}
+				},
+				{
+					"fig": "NOI-19.02",
+					"image": {
+						"file": "flat-works-30-191122-00153-bear.webp"
+					},
+					"caption": {
+						"en": ""
+					}
+				},
+				{
+					"fig": "NOI-19.03",
+					"image": {
+						"file": "flat-works-31-191122-00131-bear.webp"
+					},
+					"caption": {
+						"en": "“noise” (2019) - multilayered silkscreen on cardboard (noise series)",
+						"de": "“noise” (2019) - mehrschichtiger Siebdruck auf Karton (Noise-Serie)"
+					}
+				}
+			]
+		},
+		{
+			"key": "other",
+			"title": {
+				"en": "Other",
+				"de": "Weiteres"
+			},
+			"intro": {
+				"en": "*Other* gathers work that extends beyond the installation and the image plane: art in architecture, publications, curatorial and collaborative projects. These formats situate the same research-driven practice within public, institutional, and discursive contexts—where systems and processes are negotiated not only as material configurations but as spatial commissions, shared authorship, and printed matter. Across scales, the concern remains constant: to make structural and processual conditions legible, and to test them in the specific situations where they take effect.",
+				"de": "*Weiteres* versammelt Arbeiten, die über die Installation und die Bildfläche hinausreichen: Kunst am Bau, Publikationen, kuratorische und kollaborative Projekte. Diese Formate verorten dieselbe forschungsgeleitete Praxis in öffentlichen, institutionellen und diskursiven Kontexten – dort, wo Systeme und Prozesse nicht nur als materielle Konfigurationen verhandelt werden, sondern als räumliche Aufträge, geteilte Autorschaft und gedruckte Materie. Über alle Maßstäbe hinweg bleibt das Anliegen gleich: strukturelle und prozessuale Bedingungen lesbar zu machen und sie in den konkreten Situationen zu erproben, in denen sie wirken."
+			},
+			"items": [
+				{
+					"fig": "KYK-25.01",
+					"image": {
+						"file": "other-01-rend-bear.webp"
+					},
+					"caption": {
+						"en": "“kyklos” (2025) - in realisation Isarbalkone in Munich, stainless steel",
+						"de": "“kyklos” (2025) - in Realisierung, Isarbalkone München, Edelstahl"
+					}
+				},
+				{
+					"fig": "PHA-25.01",
+					"image": {
+						"file": "other-02-rend.webp"
+					},
+					"caption": {
+						"en": "“phaos” (2025) - Proposal Art in Construction DLR (Deutsches Zentrum für Luft- und Raumfahrt)",
+						"de": "“phaos” (2025) - Entwurf Kunst am Bau, DLR (Deutsches Zentrum für Luft- und Raumfahrt)"
+					}
+				},
+				{
+					"fig": "PHA-25.02",
+					"image": {
+						"file": "other-03-rend-2.webp"
+					},
+					"caption": {
+						"en": "“phaos” (2025) - Proposal Art in Construction DLR (Deutsches Zentrum für Luft- und Raumfahrt)",
+						"de": "“phaos” (2025) - Entwurf Kunst am Bau, DLR (Deutsches Zentrum für Luft- und Raumfahrt)"
+					}
+				},
+				{
+					"fig": "AKR-25.01",
+					"image": {
+						"file": "other-04-visualisierung-wasserbecken.webp"
+					},
+					"caption": {
+						"en": "“aktionsraum” (2025) - 2. Price TH Darmstadt Proposal Art in Construction",
+						"de": "“aktionsraum” (2025) - 2. Preis TH Darmstadt, Entwurf Kunst am Bau"
+					}
+				},
+				{
+					"fig": "AKR-25.02",
+					"image": {
+						"file": "other-05-visualisierung-aktionsraum.webp"
+					},
+					"caption": {
+						"en": "“aktionsraum” (2025) - 2. Price TH Darmstadt Proposal Art in Construction",
+						"de": "“aktionsraum” (2025) - 2. Preis TH Darmstadt, Entwurf Kunst am Bau"
+					}
+				},
+				{
+					"fig": "SCN-25.01",
+					"image": {
+						"file": "other-06-rend-4.webp"
+					},
+					"caption": {
+						"en": "“sicut nubes” (2025) - Proposal Art in Construction St. Maria Stuttgart",
+						"de": "“sicut nubes” (2025) - Entwurf Kunst am Bau, St. Maria Stuttgart"
+					}
+				},
+				{
+					"fig": "SCN-25.02",
+					"image": {
+						"file": "other-07-rend-5.webp"
+					},
+					"caption": {
+						"en": "“sicut nubes” (2025) - Proposal Art in Construction St. Maria Stuttgart",
+						"de": "“sicut nubes” (2025) - Entwurf Kunst am Bau, St. Maria Stuttgart"
+					}
+				},
+				{
+					"fig": "AKR-25.03",
+					"image": {
+						"file": "other-08-visualisierung-aktionsraum.webp"
+					},
+					"caption": {
+						"en": "“aktionsraum” (2025) - 2. Price TH Darmstadt Proposal Art in Construction",
+						"de": "“aktionsraum” (2025) - 2. Preis TH Darmstadt, Entwurf Kunst am Bau"
+					}
+				},
+				{
+					"fig": "TRA-25.01",
+					"image": {
+						"file": "other-09-rend.webp"
+					},
+					"caption": {
+						"en": "“trace” (2025) - Proposal Art in Construction RWTH Aachen Ersatzneubau Georessourcen",
+						"de": "“trace” (2025) - Entwurf Kunst am Bau, RWTH Aachen, Ersatzneubau Georessourcen"
+					}
+				},
+				{
+					"fig": "CLS-24.01",
+					"image": {
+						"file": "other-10-rendering.webp"
+					},
+					"caption": {
+						"en": "“closed system” (2024) - Realised Art in Construction Landesgartenschau Kirchheim",
+						"de": "“closed system” (2024) - Realisierte Kunst am Bau, Landesgartenschau Kirchheim"
+					}
+				},
+				{
+					"fig": "CLS-24.02",
+					"image": {
+						"file": "other-11-rendering-4.webp"
+					},
+					"caption": {
+						"en": "“closed system” (2024) - Realised Art in Construction Landesgartenschau Kirchheim",
+						"de": "“closed system” (2024) - Realisierte Kunst am Bau, Landesgartenschau Kirchheim"
+					}
+				}
+			]
+		}
+	],
+	"texts": {
+		"statement": {
+			"title": {
+				"en": "Systems, Networks, and Processes.",
+				"de": "Systeme, Netzwerke und Prozesse."
+			},
+			"columns": [
+				{
+					"en": "My artistic practice operates as a form of research concerned with the analysis of systems, networks, and processes as fundamental structures of contemporary reality. I approach these phenomena not as abstract models, but as operative frameworks that actively shape perception, behavior, and social interaction. Central to my work is the investigation of the mechanisms that regulate such systems, with the aim of making latent patterns, relational dynamics, and structural dependencies perceptible and subject to critical reflection.\n\nMy work predominantly manifests in complex, multi-layered installations that integrate digital fabrication, interactive technologies, and sculptural methodologies. These installations function as experimentally structured environments—scientifically embedded rather than conventionally immersive—in which spatial, material, and temporal parameters are systematically articulated. They are conceived to operate simultaneously on aesthetic and cognitive levels, encouraging viewers to reassess established assumptions and to engage with alternative modes of understanding.",
+					"de": "Meine künstlerische Praxis funktioniert als eine Form von Forschung, die sich mit der Analyse von Systemen, Netzwerken und Prozessen als grundlegenden Strukturen der gegenwärtigen Wirklichkeit befasst. Ich nähere mich diesen Phänomenen nicht als abstrakten Modellen, sondern als operativen Rahmen, die Wahrnehmung, Verhalten und soziale Interaktion aktiv prägen. Im Zentrum meiner Arbeit steht die Untersuchung der Mechanismen, die solche Systeme regulieren, mit dem Ziel, latente Muster, Beziehungsdynamiken und strukturelle Abhängigkeiten wahrnehmbar und einer kritischen Reflexion zugänglich zu machen.\n\nMeine Arbeit manifestiert sich überwiegend in komplexen, mehrschichtigen Installationen, die digitale Fabrikation, interaktive Technologien und bildhauerische Methoden verbinden. Diese Installationen fungieren als experimentell strukturierte Umgebungen – wissenschaftlich eingebettet statt konventionell immersiv –, in denen räumliche, materielle und zeitliche Parameter systematisch artikuliert werden. Sie sind darauf angelegt, gleichzeitig auf ästhetischer und kognitiver Ebene zu wirken und die Betrachtenden dazu anzuregen, etablierte Annahmen zu überprüfen und sich auf alternative Weisen des Verstehens einzulassen."
+				},
+				{
+					"en": "The artistic process is exploratory and iterative, grounded in research, experimentation, and reflexive analysis. I understand art as an epistemic practice: a mode of inquiry capable of producing knowledge through speculative, non-linear methodologies that extend beyond classical research paradigms. Projects typically originate from an open research question and evolve through processes of data collection, testing, and critical evaluation.\n\nMy practice is informed by a critical reflection on authorship and knowledge production, particularly in relation to collaborative and participatory models. This perspective extends into my cultural and organizational work, where I challenge the notion of the singular “genius” and develop collective strategies that position artistic practice as an enabling framework for shared ideas and socially relevant discourse. Fundamentally interdisciplinary, my work draws on methodologies and insights from sociology, sound studies, computer science, and the natural sciences, with the conviction that meaningful innovation emerges at the intersections of disciplinary fields.",
+					"de": "Der künstlerische Prozess ist explorativ und iterativ und gründet auf Recherche, Experiment und reflexiver Analyse. Ich verstehe Kunst als epistemische Praxis: als eine Form der Untersuchung, die durch spekulative, nichtlineare Methoden Wissen hervorbringen kann, das über klassische Forschungsparadigmen hinausreicht. Projekte gehen in der Regel von einer offenen Forschungsfrage aus und entwickeln sich durch Datenerhebung, Erprobung und kritische Auswertung.\n\nMeine Praxis ist von einer kritischen Reflexion über Autorschaft und Wissensproduktion geprägt, insbesondere im Hinblick auf kollaborative und partizipative Modelle. Diese Perspektive setzt sich in meiner kulturellen und organisatorischen Arbeit fort, in der ich die Vorstellung des einzelnen „Genies“ infrage stelle und kollektive Strategien entwickle, die künstlerische Praxis als ermöglichenden Rahmen für gemeinsame Ideen und gesellschaftlich relevanten Diskurs begreifen. Meine Arbeit ist grundlegend interdisziplinär und schöpft aus Methoden und Erkenntnissen der Soziologie, der Sound Studies, der Informatik und der Naturwissenschaften, in der Überzeugung, dass sinnvolle Innovation an den Schnittstellen der Disziplinen entsteht."
+				}
+			]
+		},
+		"cv": {
+			"columns": [
+				{
+					"en": "# CV\n\nJulius Niemeyer — b. 1992, Munich · Lives and works in Munich\n\n## Education\n\n2018–25 Fine Arts (Sculpture, Painting, Graphics, Sound), Academy of Fine Arts Munich — Diploma / Graduation 2025. With Olaf Metzel, Julius von Bismarck, Gerry Bibby, Jan St. Werner and Peter Kogler\n2011–17 Diploma in Architecture\n\n## Professional & Organizational\n\n2026– Managing Director, Kunst und Bauen GmbH (BBK)\n2026– Board Member, PIN — Friends of the Pinakothek der Moderne, Munich\n2025– Board / Co-direction, Rosa Stern Space e.V. and its exhibition project Nebyula\n2024– Director, PIN.yc (u40 Friends of the Pinakothek der Moderne / Brandhorst)\n2024–26 Head of Office for Art in Architecture, BBK OBB\n2024– Member, Commission for Art in Architecture, BBK OBB\n2011–24 Team Lead, Site Management, architecture offices (construction volumes up to €20 m)\n\n## Awards & Nominations\n\n2025 Shortlist Nomination, Bavarian Art Promotion Prize (Bayerischer Kunstförderpreis)\n2025 ICONIC Award: Innovative Architecture — \"Einprozent\"\n2025 Winner (realization), \"kyklos\" — Art in Architecture, Isarbalkone Munich (in realization)\n2025 Special Mention, \"Zuneigung\" — Art in Architecture\n2024 Winner (realization), \"closed system\" — Art in Architecture, Landesgartenschau Kirchheim\n2024 2nd Prize, \"Aktionsraum\" — Art in Architecture, TH Darmstadt",
+					"de": "# Lebenslauf\n\nJulius Niemeyer — geb. 1992, München · lebt und arbeitet in München\n\n## Ausbildung\n\n2018–25 Freie Kunst (Bildhauerei, Malerei, Grafik, Sound), Akademie der Bildenden Künste München — Diplom / Abschluss 2025. Bei Olaf Metzel, Julius von Bismarck, Gerry Bibby, Jan St. Werner und Peter Kogler\n2011–17 Diplom Architektur\n\n## Beruf & Organisation\n\n2026– Geschäftsführung, Kunst und Bauen GmbH (BBK)\n2026– Vorstandsmitglied, PIN — Freunde der Pinakothek der Moderne, München\n2025– Vorstand / Co-Leitung, Rosa Stern Space e.V. und dessen Ausstellungsprojekt Nebyula\n2024– Leitung, PIN.yc (U40-Freunde der Pinakothek der Moderne / Brandhorst)\n2024–26 Leitung Büro für Kunst am Bau, BBK OBB\n2024– Mitglied, Kommission für Kunst am Bau, BBK OBB\n2011–24 Teamleitung Bauleitung, Architekturbüros (Bauvolumen bis 20 Mio. €)\n\n## Preise & Nominierungen\n\n2025 Shortlist-Nominierung, Bayerischer Kunstförderpreis\n2025 ICONIC Award: Innovative Architecture — „Einprozent“\n2025 Gewinn (Realisierung), „kyklos“ — Kunst am Bau, Isarbalkone München (in Realisierung)\n2025 Lobende Erwähnung, „Zuneigung“ — Kunst am Bau\n2024 Gewinn (Realisierung), „closed system“ — Kunst am Bau, Landesgartenschau Kirchheim\n2024 2. Preis, „Aktionsraum“ — Kunst am Bau, TH Darmstadt"
+				},
+				{
+					"en": "# Selected Exhibitions\n\n2026\n\n— \"Sloppy\", Eigen + Art Lab × Rosa Stern Space e.V.\n— Various Others, Munich\n— Sound Biesenthal (Art Biesenthal)\n\n2025\n\n— \"chronos\", solo exhibition, Academy of Fine Arts Munich\n— \"Surprise Surprise\", group exhibition\n— \"Testing Facility\", Rosa Stern Space e.V.\n— \"when butterflies begin to play\", Berlin Science Week (thymia)\n\n2024\n\n— \"closed system\", Landesgartenschau Kirchheim\n— 2nd Prize, \"Aktionsraum\", Art in Architecture, TH Darmstadt (realization budget ~€2.5 m)\n\n2023\n\n— \"token\", solo exhibition, Galerie belleparais\n— \"do you love me\", AI exhibition, Kunstarealfest\n\n2022\n\n— Dynamisch Akustische Forschung — research on group dynamics and collective work, funded by Staatliche Kunsthalle Baden-Baden\n— Prizewinner, \"Kunst trifft Verfassung\", presented at the Bavarian Parliament\n— Augmented Reality, Austrian Sculpture Park, Graz\n\n2021\n\n— Sonic Sync, Lenbachhaus Munich (collective DAF)\n— Walter Rose Studio Residency / solo exhibition \"neoprozän\"\n— Open Source C³, ZKM Karlsruhe\n— AI research license, OpenAI\n\n2020\n\n— Concept and realization of the annual exhibition, Academy of Fine Arts Munich — Pandemic Edition (with Alexandra Bircken, Samira Yildirim, Florian Matzner, Martin Schmidl)\n— Historical Documentation, Haus der Kunst",
+					"de": "# Ausgewählte Ausstellungen\n\n2026\n\n— „Sloppy“, Eigen + Art Lab × Rosa Stern Space e.V.\n— Various Others, München\n— Sound Biesenthal (Art Biesenthal)\n\n2025\n\n— „chronos“, Einzelausstellung, Akademie der Bildenden Künste München\n— „Surprise Surprise“, Gruppenausstellung\n— „Testing Facility“, Rosa Stern Space e.V.\n— „when butterflies begin to play“, Berlin Science Week (thymia)\n\n2024\n\n— „closed system“, Landesgartenschau Kirchheim\n— 2. Preis, „Aktionsraum“, Kunst am Bau, TH Darmstadt (Realisierungsbudget ca. 2,5 Mio. €)\n\n2023\n\n— „token“, Einzelausstellung, Galerie belleparais\n— „do you love me“, KI-Ausstellung, Kunstarealfest\n\n2022\n\n— Dynamisch Akustische Forschung — Forschung zu Gruppendynamik und kollektivem Arbeiten, gefördert von der Staatlichen Kunsthalle Baden-Baden\n— Preis, „Kunst trifft Verfassung“, präsentiert im Bayerischen Landtag\n— Augmented Reality, Österreichischer Skulpturenpark, Graz\n\n2021\n\n— Sonic Sync, Lenbachhaus München (Kollektiv DAF)\n— Walter Rose Atelierresidenz / Einzelausstellung „neoprozän“\n— Open Source C³, ZKM Karlsruhe\n— KI-Forschungslizenz, OpenAI\n\n2020\n\n— Konzept und Realisierung der Jahresausstellung, Akademie der Bildenden Künste München — Pandemic Edition (mit Alexandra Bircken, Samira Yildirim, Florian Matzner, Martin Schmidl)\n— Historische Dokumentation, Haus der Kunst"
+				},
+				{
+					"en": "# Writing, Teaching and Curating\n\n## *Teaching*\n\n2026– Lecturer, Muthesius University of Fine Arts, Kiel (16 SWS), with Andreas Greiner\n2025 Lecturer, Academy of Fine Arts Munich — \"Munich Network\"\n2018–21 Teaching Assistant, Typography & Print Workshop, Academy of Fine Arts Munich, with Martin Schmidl\n\n## *Lectures, Talks & Moderation*\n\n2025 Moderation & impulse lecture, 50th anniversary of Karl+P (architecture office, Munich) — evening programme on Art in Architecture\n2025 Guest lecture, TU Graz — \"Kunst im Bestand\" (Institute for Architecture in Existing Contexts and Heritage Preservation)\n2023 Lecture on Art and AI, Buchheim Museum, Bernried\n2023 Lecture on Art and AI, Graf von Westphalen (law firm)\n\n## *Curating*\n\n2025 \"Einprozent\" — Art in Architecture & the Nickl Collection, curated with Lisa Luksch, incl. cataloguing of the collection — ICONIC Award\n2019 Akademiegalerie catalogue 2014–19 — concept and design (fully handwritten); award-winning concept\n\n## *Writing & Publications*\n\n2025 \"skia\" — text accompanying the work\n2025 \"chronos\" — text accompanying the diploma work, Academy of Fine Arts Munich\n2024 *Was ist Kybernetik und ist sie noch immer eine relevante theoretische Grundlage für künstlerisches Schaffen?* — thesis\n2021 Artist's book, presented at Superbooks (artists' book fair, Haus der Kunst Munich)\nExhibition texts: \"Surprise Surprise\" (2025); \"Testing Facility\" (2025), as Chair, Rosa Stern Space e.V.",
+					"de": "# Schreiben, Lehre und Kuratieren\n\n## *Lehre*\n\n2026– Lehrauftrag, Muthesius Kunsthochschule, Kiel (16 SWS), mit Andreas Greiner\n2025 Lehrauftrag, Akademie der Bildenden Künste München — „Munich Network“\n2018–21 Lehrassistenz, Werkstatt für Typografie & Druck, Akademie der Bildenden Künste München, mit Martin Schmidl\n\n## *Vorträge, Gespräche & Moderation*\n\n2025 Moderation & Impulsvortrag, 50 Jahre Karl+P (Architekturbüro, München) — Abendprogramm zu Kunst am Bau\n2025 Gastvortrag, TU Graz — „Kunst im Bestand“ (Institut für Architektur im Bestand und Denkmalpflege)\n2023 Vortrag zu Kunst und KI, Buchheim Museum, Bernried\n2023 Vortrag zu Kunst und KI, Graf von Westphalen (Kanzlei)\n\n## *Kuratieren*\n\n2025 „Einprozent“ — Kunst am Bau & Sammlung Nickl, kuratiert mit Lisa Luksch, inkl. Katalogisierung der Sammlung — ICONIC Award\n2019 Katalog der Akademiegalerie 2014–19 — Konzept und Gestaltung (vollständig handgeschrieben); preisgekröntes Konzept\n\n## *Schreiben & Publikationen*\n\n2025 „skia“ — begleitender Text zur Arbeit\n2025 „chronos“ — begleitender Text zur Diplomarbeit, Akademie der Bildenden Künste München\n2024 *Was ist Kybernetik und ist sie noch immer eine relevante theoretische Grundlage für künstlerisches Schaffen?* — Abschlussarbeit\n2021 Künstlerbuch, präsentiert auf der Superbooks (Künstlerbuchmesse, Haus der Kunst München)\nAusstellungstexte: „Surprise Surprise“ (2025); „Testing Facility“ (2025), als Vorsitz, Rosa Stern Space e.V."
+				}
+			]
+		}
+	}
+}
