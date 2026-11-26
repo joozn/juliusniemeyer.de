@@ -2,6 +2,7 @@
 //   .spine/content/*.json  und  .spine/images/*.webp
 // Danach bauen:  CONTENT_DIR=.spine/content IMG_ROOT=.spine node build.js
 // Umgebung: SPINE_URL (Pflicht, z. B. http://127.0.0.1:3002), SPINE_CHANNEL (Standard juliusniemeyer),
+//           SPINE_MIN_VERSION (nur Ereignis spine-publish: so lange neu holen, bis die Version mindestens so hoch ist, höchstens ~90 s),
 //           SPINE_PREVIEW (Vorschau-Token für den Entwurf, optional), SPINE_IMAGE_SIZE (sm|md|lg, Standard lg).
 // Rechtstexte und Shop-Beispieldaten bleiben in content/ (siehe docs/spine/website-format.md).
 const fs = require('fs');
@@ -27,9 +28,18 @@ const slug = (s) => String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(
 
 async function main() {
 	const url = `${SPINE_URL}/api/public/site/${CHANNEL}` + (process.env.SPINE_PREVIEW ? `?preview=${encodeURIComponent(process.env.SPINE_PREVIEW)}` : '');
-	const res = await fetch(url);
-	if (!res.ok) die(`${url} -> ${res.status}`);
-	const d = await res.json();
+	// Der Endpunkt hat max-age=60: direkt nach dem Veröffentlichen kann noch die alte Fassung kommen.
+	const min = Number(process.env.SPINE_MIN_VERSION) || 0;
+	let d;
+	for (let i = 0; ; i++) {
+		const res = await fetch(url, { cache: 'no-store' });
+		if (!res.ok) die(`${url} -> ${res.status}`);
+		d = await res.json();
+		if (!min || d.version >= min) break;
+		if (i >= 9) die(`Version ${d.version} < erwartet ${min} nach ~90 s, Abbruch`);
+		console.log(`Version ${d.version} < ${min}, warte 10 s …`);
+		await new Promise((r) => setTimeout(r, 10000));
+	}
 	if (d.format !== 'website/1') die(`unbekanntes Format: ${d.format}`);
 	console.log(`SPINE ${CHANNEL}: version ${d.version}${d.preview ? ' (Vorschau)' : ''}`);
 
