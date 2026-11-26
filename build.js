@@ -7,7 +7,11 @@ const sharp = require('sharp');
 const { marked } = require('marked');
 
 const OUT = '_site';
-const read = (f) => JSON.parse(fs.readFileSync(path.join('content', f), 'utf8'));
+// Content source: content/ (default) or .spine/content (written by tools/fetch-spine.js from SPINE, set CONTENT_DIR + IMG_ROOT).
+const CONTENT_DIR = process.env.CONTENT_DIR || 'content';
+const IMG_ROOT = process.env.IMG_ROOT || '.';
+const read = (f) => JSON.parse(fs.readFileSync(path.join(CONTENT_DIR, f), 'utf8'));
+const readLocal = (f) => JSON.parse(fs.readFileSync(path.join('content', f), 'utf8')); // stays in the repo: legal texts, shop example data
 const md = (s = '') => marked.parse(s, { breaks: true });
 const mdInline = (s = '') => marked.parseInline(s);
 const esc = (s = '') => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
@@ -29,9 +33,9 @@ const cv = read('cv.json');
 // (images stay on the website).
 const KANAL = 'juliusniemeyer';
 const SPINE_URL = (process.env.SPINE_URL || '').replace(/\/$/, '');
-let available = read('available.json');
+let available = readLocal('available.json');
 // agb, widerruf, versand are drafts (entwurf: true) and only built with SHOP_PREVIEW until they are checked.
-const legal = ['impressum', 'datenschutz', 'agb', 'widerruf', 'versand'].map((n) => ({ name: n, ...read(`legal/${n}.json`) }));
+const legal = ['impressum', 'datenschutz', 'agb', 'widerruf', 'versand'].map((n) => ({ name: n, ...readLocal(`legal/${n}.json`) }));
 
 // Shop switches (see deploy/RUNBOOK-SHOP-LIVE.md):
 // - SHOP_PREVIEW=1 (local only): shop with SPINE data or example data, legal drafts included.
@@ -113,7 +117,7 @@ async function processImages() {
 	const worker = async () => {
 		while (queue.length) {
 			const src = queue.shift();
-			const file = path.join('.', src); // "/images/x.webp" -> "images/x.webp"
+			const file = path.join(IMG_ROOT, src); // "/images/x.webp" -> "images/x.webp"
 			if (!fs.existsSync(file)) {
 				console.warn('  ! missing image', src);
 				continue;
