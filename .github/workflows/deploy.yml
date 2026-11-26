@@ -4,11 +4,19 @@
 # Upload only runs once the repository variable DEPLOY_HOST is set.
 # Needed: variable DEPLOY_HOST, secrets DEPLOY_SSH_KEY + DEPLOY_KNOWN_HOSTS.
 # The server side restricts the key to rrsync into /opt/website/site.
+#
+# Quelle der Inhalte: Standard ist content/ im Repo. Mit der Variable SITE_SOURCE=spine holt der Build die Inhalte
+# vor dem Bauen aus SPINE (tools/fetch-spine.js, öffentlicher Endpunkt, kein Token nötig; Adresse: Variable
+# SITE_SPINE_URL, Standard https://app.spineapp.de). Das Ereignis spine-publish (SPINE: "Veröffentlichen") wird nur
+# bei SITE_SOURCE=spine umgesetzt, sonst übersprungen: So ändert es die Live-Seite nicht, solange Julius nicht umgestellt hat.
+# Schlägt der Abruf fehl, bricht der Lauf ab und die alte Seite bleibt stehen.
 name: Build & deploy website
 
 on:
   push:
     branches: [main]
+  repository_dispatch:
+    types: [spine-publish]
   workflow_dispatch:
 
 concurrency:
@@ -18,6 +26,8 @@ concurrency:
 jobs:
   build-deploy:
     runs-on: ubuntu-latest
+    # spine-publish nur, wenn die Seite auf SPINE umgestellt ist
+    if: github.event_name != 'repository_dispatch' || vars.SITE_SOURCE == 'spine'
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
@@ -25,12 +35,20 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      - name: Inhalte aus SPINE holen
+        if: vars.SITE_SOURCE == 'spine'
+        run: node tools/fetch-spine.js
+        env:
+          SPINE_URL: ${{ vars.SITE_SPINE_URL || 'https://app.spineapp.de' }}
+          SPINE_CHANNEL: juliusniemeyer
       # Shop: repository variables SHOP_LIVE=1 and SPINE_URL (deploy/RUNBOOK-SHOP-LIVE.md). Empty = "coming soon".
       # With SHOP_LIVE=1 the build fails if SPINE is unreachable or legal texts are drafts – then nothing is uploaded.
       - run: npm run build
         env:
           SHOP_LIVE: ${{ vars.SHOP_LIVE }}
           SPINE_URL: ${{ vars.SPINE_URL }}
+          CONTENT_DIR: ${{ vars.SITE_SOURCE == 'spine' && '.spine/content' || '' }}
+          IMG_ROOT: ${{ vars.SITE_SOURCE == 'spine' && '.spine' || '' }}
 
       - name: Upload to server
         if: vars.DEPLOY_HOST != ''
