@@ -50,10 +50,11 @@ const fail = (msg) => {
 	process.exit(1);
 };
 
-// Date top right = state of the document: day of the last commit (falls back to today).
+// Date top right = state of the document: publication date from SPINE (site.stand), else day of the last commit (falls back to today).
 const stand = (() => {
 	let d;
-	try {
+	if (site.stand) d = new Date(site.stand);
+	if (!d || isNaN(d)) try {
 		d = new Date(execSync('git log -1 --format=%cI', { encoding: 'utf8' }).trim());
 	} catch {}
 	if (!d || isNaN(d)) d = new Date();

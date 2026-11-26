@@ -55,6 +55,7 @@ async function main() {
 		footer_credit: s.footerCredit,
 		email: s.email,
 	};
+	if (d.publishedAt) site.stand = d.publishedAt; // Datum oben rechts
 	flat(site, 'footer_quote', s.footerQuote);
 	flat(site, 'description', s.description);
 	if (s.announcement?.text?.de) site.aktuell_de = s.announcement.text.de;
