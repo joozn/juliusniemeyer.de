@@ -1,5 +1,5 @@
 # juliusniemeyer.de – Website von Julius als Künstler, mit vorbereitetem Werk-Shop
-> Art: Website · Ordner `C:\dev\01_websites\juliusniemeyer-web` · Repo `github.com/joozn/juliusniemeyer.de` (Push auf main = Deploy) · App-ID `website` · https://juliusniemeyer.de · Stand: 2026-11-05
+> Art: Website · Ordner `C:\dev\01_websites\juliusniemeyer-web` · Repo `github.com/joozn/juliusniemeyer.de` (Push auf main = Deploy) · App-ID `website` · https://juliusniemeyer.de · Stand: 2026-11-29
 
 ## Was ist das
 Die persönliche Künstler-Website von Julius: Werkgruppen (Installation, Flat Works, Other), Artist Statement, CV.
@@ -20,7 +20,10 @@ die Website zeigt nur an.
 - `favicon.ico` und `og-image.jpg` sind wieder da (15.10.).
 - **CMS-Login über den Mainframe live und getestet (04./05.11.2026):** `/admin` → „Mit GitHub anmelden“ → Mainframe-Popup → drin. Mainframe-Seite: `server/cmsauth.mjs`, Route `/cms-auth/auth`; Token (fine-grained, nur dieses Repo, läuft Okt. 2027 ab) liegt als `STUDIO_CMS_TOKEN_WEBSITE` in `/opt/studio/.env`, geht nur an juliusniemeyer.de. `admin/config.yml`: `base_url: https://studio.studioniemeyer.de/cms-auth`.
 
+- **SPINE als CMS (25.–29.11.2026):** Build kann Inhalte aus SPINE holen (`tools/fetch-spine.js`, Format `website/1`, Doku `docs/spine/website-format.md`; Endpunkt `https://app.spineapp.de/api/public/site/juliusniemeyer`, Version 1 = Ist-Stand, Seite identisch geprüft). Workflow reagiert auf `repository_dispatch spine-publish`, aber nur mit GitHub-Variable `SITE_SOURCE=spine` (noch nicht gesetzt, Standard `content/`). Datum oben rechts = SPINE-`publishedAt`. Deployt: `0bcfa51` (29.11.). Sveltia-CMS wird damit abgelöst.
+
 ## Wie es weitergeht
+0. SPINE Stufe 2 (Webhook) abwarten, Fine-grained Token (Contents: Read and write, nur dieses Repo) trägt Julius in SPINE ein; dann mit Julius' OK `SITE_SOURCE=spine` setzen.
 1. Shop live schalten im gemeinsamen Deploy-Termin nach SPINE, Ablauf in `deploy/RUNBOOK-SHOP-LIVE.md`
    (Variablen `SHOP_LIVE=1`, `SPINE_URL=https://oeuvre.studioniemeyer.de`). Der Build bricht ab, solange Rechtstexte Entwurf sind.
 2. Testkauf (Karte 4242 + PayPal, danach erstatten), danach zurück auf „Coming soon“, bis Julius den echten Start freigibt.
